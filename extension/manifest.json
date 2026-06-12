@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Chess Coach (live time-coach)",
+  "version": "0.1.0",
+  "description": "Reads your live Chess.com board and clocks and streams them to the local Chess Coach backend for time-management coaching.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.chess.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.chess.com/*"],
+      "js": ["selectors.js", "ws_client.js", "overlay.js", "content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Chess Coach"
+  }
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Stockfish binary (downloaded by engine/setup_engine.py, not committed)
+engine/stockfish/
+
+# Local config overrides and logs
+config.local.json
+*.log
+
+# Claude Code machine-local settings (permissions allowlist)
+.claude/settings.local.json
+
+# Generated review reports
+review/reports/
